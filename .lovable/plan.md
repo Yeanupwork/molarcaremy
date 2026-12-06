@@ -6,13 +6,10 @@
 3. **Theragon x Disruptive Doctors Conference 2026 – Menara KEN!** — the conference collage image.
 Captions are used as written (the "responsible + Antibiotic Use ... Stewardship ," typo kept unless you say otherwise). Events cards already exist for all three and stay unchanged.
 
-## How the MIMS slide is highlighted
-- **Opens first**: it becomes slide 1, so it shows on arrival and the pop-up's "View more" lands right on it.
-- **"Featured" ribbon**: small gold/red badge "Featured · MIMS Recognition" above the title, matching the poster's red-and-gold colours.
-- **Accent frame**: a thin red/gold border and soft glow around this card only, so it stands out from ordinary slides.
-- **Subtitle line**: "The First Original Innovative Treatment Solution from Malaysia" in navy italic under the title.
-- **Pause on featured**: the carousel waits longer on this slide (or never auto-advances away from it until the visitor moves on).
-- **Dot marker**: its navigation dot shown as a small star/gold dot so it's findable after browsing.
+## How the MIMS slide is highlighted (my choice: clear but restrained)
+- **Opens first**: it becomes slide 1, so visitors see it on arrival.
+- **"Featured" badge**: small red-and-gold "Featured · MIMS Recognition" label above the title, matching the poster colours.
+- **Subtitle line**: "The First Original Innovative Treatment Solution from Malaysia" under the title.
 - **Clear button**: "Read More" becomes a filled navy "View Recognition" button that opens the poster full-size.
 
 ## Technical details
