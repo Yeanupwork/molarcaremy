@@ -13,7 +13,7 @@ const AnnouncementNotification = () => {
         <DialogTitle className="sr-only">MolarCare RinseGard: Recognition by MIMS</DialogTitle>
         <DialogDescription className="sr-only">View the MIMS recognition announcement in Stories.</DialogDescription>
         <Link
-          to="/stories"
+          to="/stories/announcement"
           aria-label="Read the MIMS recognition announcement in Stories"
           onClick={() => setOpen(false)}
           className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
