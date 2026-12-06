@@ -11,6 +11,26 @@ import { announcements } from "@/data/announcements";
 
 const events = [
 {
+  id: 10,
+  date: "Dec 2026",
+  time: "",
+  status: "upcoming" as const,
+  title: "The First Original Innovative Treatment Solution from Malaysia",
+  description: `Another remarkable milestone achieved!
+
+We are delighted to share that MolarCare RinseGard is *officially listed* in MIMS – Mouth & Ear, Chapter 15.
+
+This recognition marks an important achievement in Theragon's journey, highlighting the progress of our locally developed innovation within the healthcare industry.
+
+From product innovation and development to professional recognition, this milestone reinforces our commitment to introducing innovative treatment solutions and creating greater value for healthcare professionals and patients.
+
+We are proud to bring Malaysian innovation onto a wider healthcare platform.
+
+Innovation Begins Locally. Recognition Moves Us Forward.
+
+Healing in Infinite Ways.`
+},
+{
   id: 9,
   date: "Nov 2026",
   time: "",
@@ -119,11 +139,18 @@ const Announcement = () => {
   const toggleExpanded = (id: number) =>
   setExpandedIds((prev) => prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]);
 
+  const renderEmphasis = (part: string, key: number) =>
+  part.split(/(\*[^*]+\*)/g).map((chunk, j) =>
+  chunk.length > 2 && chunk.startsWith("*") && chunk.endsWith("*") ?
+  <strong key={`${key}-${j}`} className="font-semibold text-navy">{chunk.slice(1, -1)}</strong> :
+  chunk
+  );
+
   const renderDescription = (text: string) =>
   text.split(/(https?:\/\/[^\s]+|Webinar Replay \(for HCP only\))/g).map((part, i) =>
   part.match(/^https?:\/\//) || part === "Webinar Replay (for HCP only)" ?
   <a key={i} href={part === "Webinar Replay (for HCP only)" ? "https://www.youtube.com/live/mlhkMOgOEu0?si=bLdIqb6eoXPcD9CC" : part} target="_blank" rel="noopener noreferrer" className="text-accent underline break-all">{part}</a> :
-  part
+  <span key={i}>{renderEmphasis(part, i)}</span>
   );
 
   const slidePhotos = announcements[currentSlide].images ?? [announcements[currentSlide].image];
@@ -282,7 +309,7 @@ const Announcement = () => {
                         </h3>
                         {!isOpen &&
                         <p className="text-muted-foreground text-sm leading-relaxed mt-1.5 line-clamp-2">
-                          {event.description}
+                          {event.description.replace(/\*/g, "")}
                         </p>
                         }
                       </div>
