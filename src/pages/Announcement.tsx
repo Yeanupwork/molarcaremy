@@ -41,6 +41,20 @@ Our sincere appreciation to the PERDIM EXCO for their visit, engagement and supp
 Healing in Infinite Ways.`
 },
 {
+  id: 8,
+  date: "Sept 2026",
+  time: "",
+  status: "upcoming" as const,
+  title: "Theragon x Disruptive Doctors Conference 2026 – Menara KEN!",
+  description: `Theragon successfully participated in the Disruptive Doctors Conference 2026 at Menara KEN!
+
+The event provided a valuable platform to connect with doctors and healthcare professionals, introduce MolarCare RinseGard, and strengthen product awareness through direct engagement with the medical community.
+
+Through this initiative, we aim to strengthen our engagement with healthcare professionals, promote greater public awareness of responsible + Antibiotic Use and Antimicrobial Stewardship , and support the adoption of innovative healthcare solutions that contribute to better patient outcomes.
+
+Another significant milestone in Theragon's continued commitment to advancing healthcare innovation, empowering medical professionals, and contributing to a healthier Malaysia.`
+},
+{
   id: 6,
   date: "Aug 2026",
   time: "                                                                          ",
