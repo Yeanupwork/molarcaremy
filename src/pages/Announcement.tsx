@@ -11,6 +11,20 @@ import { announcements } from "@/data/announcements";
 
 const events = [
 {
+  id: 9,
+  date: "Nov 2026",
+  time: "",
+  status: "upcoming" as const,
+  title: "Theragon x PERDIM: MolarCare RinseGard On-Ground Event – PERDIM AGM @ Terengganu!",
+  description: `Theragon, together with PERDIM, successfully brought the MolarCare RinseGard on-ground event to the East Coast, marking another milestone in expanding our reach to healthcare professionals across Malaysia.
+
+Through this initiative, we aim to further strengthen engagement with healthcare professionals, increase product awareness, and enhance the accessibility and availability of MolarCare RinseGard to Malaysians nationwide.
+
+A meaningful step forward in bringing our locally developed innovation closer to more healthcare professionals and the Malaysian public!
+
+Reaching Further. Connecting More. Making RinseGard More Accessible.`
+},
+{
   id: 7,
   date: "Sept 2026",
   time: "                                                                          ",
