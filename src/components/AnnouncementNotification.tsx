@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
-import notificationImage from "@/assets/mims-notification.jpg.asset.json";
+import notificationImage from "@/assets/mims-notification.jpg";
 
 const AnnouncementNotification = () => {
   const { pathname } = useLocation();
@@ -19,7 +19,7 @@ const AnnouncementNotification = () => {
           className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"
         >
           <img
-            src={notificationImage.url}
+            src={notificationImage}
             alt="MolarCare RinseGard recognition by MIMS"
             width={768}
             height={817}
