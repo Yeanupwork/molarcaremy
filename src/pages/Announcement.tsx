@@ -6,6 +6,8 @@ import Footer from "@/components/layout/Footer";
 import {
   Dialog,
   DialogContent,
+  DialogTitle,
+  DialogDescription,
   DialogOverlay } from
 "@/components/ui/dialog";
 import { announcements } from "@/data/announcements";
@@ -139,6 +141,7 @@ const Announcement = () => {
     const index = announcements.findIndex(item => String(item.id) === announcementId);
     setCurrentSlide(Math.max(0, index));
   }, [announcementId]);
+  const [showFullText, setShowFullText] = useState(false);
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const [photoIndex, setPhotoIndex] = useState(0);
   const [expandedIds, setExpandedIds] = useState<number[]>([]);
@@ -198,15 +201,15 @@ const Announcement = () => {
           <div className="bg-card rounded-2xl shadow-lg-custom overflow-hidden">
               <div className="grid md:grid-cols-2 gap-0 items-stretch">
                 {/* Content */}
-                <div className="p-6 md:p-10 flex flex-col justify-center">
+                <div className="p-6 md:p-12 lg:p-16 flex flex-col justify-center">
                   <h2 className="text-2xl md:text-3xl font-bold text-navy mb-3">
                     {announcements[currentSlide].title}
                   </h2>
                   <p className="text-muted-foreground mb-5 whitespace-pre-line text-sm md:text-base leading-relaxed">
-                    {renderDescription(announcements[currentSlide].description)}
+                    {renderDescription(announcements[currentSlide].description.split(/\n\s*\n/).slice(0, 2).join("\n\n"))}
                   </p>
                   <button
-                    onClick={() => setSelectedImage(slidePhotos[photoIndex] ?? announcements[currentSlide].detailImage)}
+                    onClick={() => setShowFullText(true)}
                     className="text-accent font-semibold flex items-center gap-1 hover:gap-2 transition-all">
                     Read More <ChevronRight className="w-4 h-4" />
                   </button>
@@ -222,7 +225,7 @@ const Announcement = () => {
                       key={slidePhotos[photoIndex]}
                       src={slidePhotos[photoIndex]}
                       alt={announcements[currentSlide].title}
-                      className="w-full h-full max-h-[300px] object-contain animate-in fade-in duration-700" />
+                      className="w-full h-[360px] md:h-[500px] object-contain animate-in fade-in duration-700" />
                   </button>
                   {slidePhotos.length > 1 &&
                   <div className="flex items-center justify-center gap-2">
@@ -340,6 +343,19 @@ const Announcement = () => {
       </main>
 
       <Footer />
+
+      <Dialog open={showFullText} onOpenChange={setShowFullText}>
+        <DialogContent className="max-w-2xl max-h-[85svh] overflow-y-auto p-6 md:p-10">
+          <DialogTitle className="pr-6 text-2xl font-bold text-navy">
+            {announcements[currentSlide].title}
+          </DialogTitle>
+          <DialogDescription asChild>
+            <div className="whitespace-pre-line text-base leading-relaxed text-muted-foreground">
+              {renderDescription(announcements[currentSlide].description)}
+            </div>
+          </DialogDescription>
+        </DialogContent>
+      </Dialog>
 
       {/* Full-screen Image Modal */}
       <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
