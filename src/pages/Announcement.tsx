@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useSearchParams } from "react-router-dom";
 import { ChevronRight, ChevronLeft, X, ChevronDown } from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -131,7 +132,13 @@ Another significant milestone in Theragon's continued commitment to advancing he
 
 
 const Announcement = () => {
+  const [searchParams] = useSearchParams();
+  const announcementId = searchParams.get("announcement");
   const [currentSlide, setCurrentSlide] = useState(0);
+  useEffect(() => {
+    const index = announcements.findIndex(item => String(item.id) === announcementId);
+    setCurrentSlide(Math.max(0, index));
+  }, [announcementId]);
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const [photoIndex, setPhotoIndex] = useState(0);
   const [expandedIds, setExpandedIds] = useState<number[]>([]);
@@ -196,11 +203,7 @@ const Announcement = () => {
                     {announcements[currentSlide].title}
                   </h2>
                   <p className="text-muted-foreground mb-5 whitespace-pre-line text-sm md:text-base leading-relaxed">
-                    {announcements[currentSlide].description.split(/(https?:\/\/[^\s]+|Webinar Replay \(for HCP only\))/g).map((part, i) =>
-                      part.match(/^https?:\/\//) || part === "Webinar Replay (for HCP only)" ? (
-                        <a key={i} href={part === "Webinar Replay (for HCP only)" ? "https://www.youtube.com/live/mlhkMOgOEu0?si=bLdIqb6eoXPcD9CC" : part} target="_blank" rel="noopener noreferrer" className="text-accent underline break-all">{part}</a>
-                      ) : part
-                    )}
+                    {renderDescription(announcements[currentSlide].description)}
                   </p>
                   <button
                     onClick={() => setSelectedImage(slidePhotos[photoIndex] ?? announcements[currentSlide].detailImage)}
