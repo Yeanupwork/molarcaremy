@@ -1,3 +1,4 @@
+import perdimAgmImg from "@/assets/perdim-agm-terengganu.jpeg";
 import mimsRecognitionImg from "@/assets/mims-recognition-dec-2026.png";
 import rinsegardLaunchImg from "@/assets/rinsegard-launch.png";
 import independentClinicImg from "@/assets/independent-clinic.jpg";
@@ -23,6 +24,13 @@ export interface Announcement {
 
 export const announcements: Announcement[] = [
   { id: 8, title: "MolarCare RinseGard – Recognition by MIMS", description: "The First Original Innovative Treatment Solution from Malaysia\n\nAnother remarkable milestone achieved!\r\n\r\nWe are delighted to share that MolarCare RinseGard is *officially listed* in MIMS – Mouth & Ear, Chapter 15.\r\n\r\nThis recognition marks an important achievement in Theragon's journey, highlighting the progress of our locally developed innovation within the healthcare industry.\r\n\r\nFrom product innovation and development to professional recognition, this milestone reinforces our commitment to introducing innovative treatment solutions and creating greater value for healthcare professionals and patients.\r\n\r\nWe are proud to bring Malaysian innovation onto a wider healthcare platform.\r\n\r\nInnovation Begins Locally. Recognition Moves Us Forward.\r\n\r\nHealing in Infinite Ways.", image: mimsRecognitionImg, detailImage: mimsRecognitionImg },
+  {
+    id: 9,
+    title: "Theragon x PERDIM: MolarCare RinseGard On-Ground Event – PERDIM AGM @ Terengganu!",
+    description: "Theragon, together with PERDIM, successfully brought the MolarCare RinseGard on-ground event to the East Coast, marking another milestone in expanding our reach to healthcare professionals across Malaysia.\r\n\r\nThrough this initiative, we aim to further strengthen engagement with healthcare professionals, increase product awareness, and enhance the accessibility and availability of MolarCare RinseGard to Malaysians nationwide.\r\n\r\nA meaningful step forward in bringing our locally developed innovation closer to more healthcare professionals and the Malaysian public!\r\n\r\nReaching Further. Connecting More. Making RinseGard More Accessible.",
+    image: perdimAgmImg,
+    detailImage: perdimAgmImg,
+  },
   {
     id: 7,
     title: "Theragon x PERDIM: Manufacturing Site Visit & Endorsement Agreement",
