@@ -1,3 +1,4 @@
+import ddcConferenceImg from "@/assets/ddc-conference-2026.png";
 import perdimAgmImg from "@/assets/perdim-agm-terengganu.jpeg";
 import mimsRecognitionImg from "@/assets/mims-recognition-dec-2026.png";
 import rinsegardLaunchImg from "@/assets/rinsegard-launch.png";
@@ -30,6 +31,13 @@ export const announcements: Announcement[] = [
     description: "Theragon, together with PERDIM, successfully brought the MolarCare RinseGard on-ground event to the East Coast, marking another milestone in expanding our reach to healthcare professionals across Malaysia.\r\n\r\nThrough this initiative, we aim to further strengthen engagement with healthcare professionals, increase product awareness, and enhance the accessibility and availability of MolarCare RinseGard to Malaysians nationwide.\r\n\r\nA meaningful step forward in bringing our locally developed innovation closer to more healthcare professionals and the Malaysian public!\r\n\r\nReaching Further. Connecting More. Making RinseGard More Accessible.",
     image: perdimAgmImg,
     detailImage: perdimAgmImg,
+  },
+  {
+    id: 10,
+    title: "Theragon x Disruptive Doctors Conference 2026 – Menara KEN!",
+    description: "Theragon successfully participated in the Disruptive Doctors Conference 2026 at Menara KEN!\r\n\r\nThe event provided a valuable platform to connect with doctors and healthcare professionals, introduce MolarCare RinseGard, and strengthen product awareness through direct engagement with the medical community.\r\n\r\nThrough this initiative, we aim to strengthen our engagement with healthcare professionals, promote greater public awareness of responsible + Antibiotic Use and Antimicrobial Stewardship , and support the adoption of innovative healthcare solutions that contribute to better patient outcomes.\r\n\r\nAnother significant milestone in Theragon's continued commitment to advancing healthcare innovation, empowering medical professionals, and contributing to a healthier Malaysia.",
+    image: ddcConferenceImg,
+    detailImage: ddcConferenceImg,
   },
   {
     id: 7,
