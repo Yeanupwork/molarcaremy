@@ -120,7 +120,7 @@ const Footer = () => {
               <div className="flex items-start gap-2 text-muted-foreground text-sm">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
                 <span>
-                  Suite 45, Unit 2-1, Level 2, Tower 3, UOA Business Park, No 1, Jalan Pengaturcara U1/51, Seksyen U1, 40150 Shah Alam, Selangor, Malaysia
+                  No. 18-1, Jalan Astaka 4C/KU2, Bandar Bukit Raja, 41050, Klang, Selangor, Malaysia
                 </span>
               </div>
               <a 
